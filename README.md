@@ -1,4 +1,5 @@
 # JarvisLab
+Si, use claude pero antes de que alguien llegue, no, la use para apoyarme en especial en eso de conectar la api y esas cosas pero de ahi nada.
 
 Laboratorio virtual para construir y probar inventos con física, con un asistente que los diseña contigo.
 
